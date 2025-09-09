@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Oriental Food City Eindhoven — Authentic Cantonese & Dim Sum</title>
+    <meta name="description" content="Authentic Cantonese & dim sum in the heart of Eindhoven. View our menu and call to book your table today.">
+    
+    <!-- Preconnect to Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Preload hero image -->
+    <link rel="preload" as="image" href="/assets/hero.jpg">
+    
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "New Oriental Food City",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Heuvel Galerie",
+            "postalCode": "5611 DK",
+            "addressLocality": "Eindhoven",
+            "addressCountry": "NL"
+        },
+        "telephone": "+31-40-123-4567",
+        "servesCuisine": ["Cantonese", "Dim Sum", "Chinese"],
+        "priceRange": "€€",
+        "openingHours": [
+            "Mo-Su 11:00-22:00"
+        ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Skip to content link -->
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <!-- Header -->
+    <header role="banner" class="header">
+        <nav class="nav" aria-label="Primary navigation">
+            <div class="nav__container">
+                <div class="nav__logo">
+                    <span class="logo">NEW ORIENTAL · EINDHOVEN</span>
+                </div>
+                
+                <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+                    <span class="nav__toggle-line"></span>
+                    <span class="nav__toggle-line"></span>
+                    <span class="nav__toggle-line"></span>
+                </button>
+                
+                <ul class="nav__menu" id="nav-menu">
+                    <li><a href="#menu" class="nav__link">Menu</a></li>
+                    <li><a href="#dim-sum" class="nav__link">Dim Sum</a></li>
+                    <li><a href="#gallery" class="nav__link">Gallery</a></li>
+                    <li><a href="#hours" class="nav__link">Hours</a></li>
+                    <li><a href="#location" class="nav__link">Find Us</a></li>
+                </ul>
+                
+                <div class="nav__cta">
+                    <a href="tel:+31401234567" class="btn btn--primary">Call to Book</a>
+                    <a href="https://maps.google.com/?q=Heuvel+Galerie+Eindhoven" class="btn btn--secondary">Get Directions</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero__media">
+                <picture>
+                    <source srcset="/assets/hero.webp" type="image/webp">
+                    <img src="/assets/hero.jpg" alt="Steaming dim sum baskets and Cantonese dishes at New Oriental Food City" class="hero__image">
+                </picture>
+                <div class="hero__overlay"></div>
+                <div class="hero__particles"></div>
+            </div>
+            
+            <div class="hero__content">
+                <div class="container">
+                    <h1 class="hero__title">Authentic Cantonese & Dim Sum in the Heart of Eindhoven</h1>
+                    <p class="hero__subtitle">From steamed classics to Cantonese roast—made fresh, meant for sharing.</p>
+                    
+                    <div class="hero__cta">
+                        <a href="tel:+31401234567" class="btn btn--primary btn--large">Call to Book</a>
+                        <a href="/assets/menu.pdf" class="btn btn--secondary btn--large" target="_blank">View Menu (PDF)</a>
+                    </div>
+                    
+                    <div class="hero__trust">
+                        <div class="trust-item">
+                            <div class="stars" aria-label="4.8 out of 5 stars">★★★★★</div>
+                            <span>4.8/5 Reviews</span>
+                        </div>
+                        <div class="trust-item">Central location</div>
+                        <div class="trust-item">Freshly made dim sum</div>
+                        <div class="trust-item">Family-friendly</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Marquee Highlights -->
+        <section class="marquee" aria-label="Signature dishes">
+            <div class="marquee__track">
+                <span class="marquee__item">Steamed Har Gow</span>
+                <span class="marquee__item">Siu Mai</span>
+                <span class="marquee__item">Cantonese Roast Duck</span>
+                <span class="marquee__item">Ho Fun Noodles</span>
+                <span class="marquee__item">Jasmine Tea</span>
+                <span class="marquee__item">Char Siu Bao</span>
+                <span class="marquee__item">Salt & Pepper Prawns</span>
+            </div>
+        </section>
+
+        <!-- Signature Dishes -->
+        <section class="signatures" id="dim-sum">
+            <div class="container">
+                <div class="signatures__grid">
+                    <div class="signatures__content">
+                        <h2 class="section-title">Signature Dishes</h2>
+                        <p class="section-subtitle">Handcrafted with traditional Cantonese techniques, each dish tells a story of authentic flavors and culinary heritage.</p>
+                        
+                        <div class="dish-cards">
+                            <div class="dish-card">
+                                <img src="/assets/har-gow.jpg" alt="Steamed har gow dumplings" class="dish-card__image">
+                                <div class="dish-card__content">
+                                    <h3 class="dish-card__name">Har Gow</h3>
+                                    <p class="dish-card__description">Delicate steamed shrimp dumplings</p>
+                                    <span class="dish-card__price">€8.50</span>
+                                </div>
+                            </div>
+                            
+                            <div class="dish-card">
+                                <img src="/assets/siu-mai.jpg" alt="Traditional siu mai dumplings" class="dish-card__image">
+                                <div class="dish-card__content">
+                                    <h3 class="dish-card__name">Siu Mai</h3>
+                                    <p class="dish-card__description">Open-topped pork and shrimp dumplings</p>
+                                    <span class="dish-card__price">€7.80</span>
+                                </div>
+                            </div>
+                            
+                            <div class="dish-card">
+                                <img src="/assets/roast-duck.jpg" alt="Cantonese roast duck" class="dish-card__image">
+                                <div class="dish-card__content">
+                                    <h3 class="dish-card__name">Cantonese Roast Duck</h3>
+                                    <p class="dish-card__description">Crispy skin, tender meat, five-spice glaze</p>
+                                    <span class="dish-card__price">€24.90</span>
+                                </div>
+                            </div>
+                            
+                            <div class="dish-card">
+                                <img src="/assets/ho-fun.jpg" alt="Beef ho fun noodles" class="dish-card__image">
+                                <div class="dish-card__content">
+                                    <h3 class="dish-card__name">Beef Ho Fun</h3>
+                                    <p class="dish-card__description">Wok-fried rice noodles with tender beef</p>
+                                    <span class="dish-card__price">€16.50</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="signatures__gallery">
+                        <img src="/assets/gallery-1.jpg" alt="Dim sum preparation in our kitchen" class="gallery-image gallery-image--large">
+                        <img src="/assets/gallery-2.jpg" alt="Traditional tea service" class="gallery-image">
+                        <img src="/assets/gallery-3.jpg" alt="Fresh ingredients for dim sum" class="gallery-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Preview -->
+        <section class="menu-preview" id="menu">
+            <div class="container">
+                <h2 class="section-title">Our Menu</h2>
+                <p class="section-subtitle">Explore our authentic Cantonese cuisine</p>
+                
+                <div class="tabs" role="tablist">
+                    <button class="tab" role="tab" aria-selected="true" aria-controls="dim-sum-panel" id="dim-sum-tab">Dim Sum</button>
+                    <button class="tab" role="tab" aria-selected="false" aria-controls="classics-panel" id="classics-tab">Classics</button>
+                    <button class="tab" role="tab" aria-selected="false" aria-controls="roasts-panel" id="roasts-tab">Roasts</button>
+                    <button class="tab" role="tab" aria-selected="false" aria-controls="noodles-panel" id="noodles-tab">Noodles & Rice</button>
+                </div>
+                
+                <div class="tab-panels">
+                    <div class="tab-panel" role="tabpanel" id="dim-sum-panel" aria-labelledby="dim-sum-tab">
+                        <div class="menu-grid">
+                            <div class="menu-item">
+                                <span class="menu-item__name">Har Gow</span>
+                                <span class="menu-item__price">€8.50</span>
+                            </div>
+                            <div class="menu-item">
+                                <span class="menu-item__name">Siu Mai</span>
+                                <span class="menu-item__price">€7.80</span>
+                            </div>
+                            <div class="menu-item">
+                                <span class="menu-item__name">Char Siu Bao</span>
+                                <span class="menu-item__price">€6.90</span>
+                            </div>
+                            <div class="menu-item">
+                                <span class="menu-item__name">Cheung Fun</span>
+                                <span class="menu-item__price">€8.20</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-panel" role="tabpanel" id="classics-panel" aria-labelledby="classics-tab" hidden>
+                        <div class="menu-grid">
+                            <div class="menu-item">
+                                <span class="menu-item__name">Sweet & Sour Pork</span>
+                                <span class="menu-item__price">€18.50</span>
+                            </div>
+                            <div class="menu-item">
+                                <span class="menu-item__name">Kung Pao Chicken</span>
+                                <span class="menu-item__price">€17.80</span>
+                            </div>
+                            <div class="menu-item">
+                                <span class="menu-item__name">Mapo Tofu</span>
+                                <span class="menu-item__price">€14.90</span>
+                            </div>
+                            <div class="menu-item">
+                                <span class="menu-item__name">Salt & Pepper Prawns</span>
+                                <span class="menu-item__price">€22.50</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-panel" role="tabpanel" id="roasts-panel" aria-labelledby="roasts-tab" hidden>
+                        <div class="menu-grid">
+                            <div class="menu-item">
+                                <span class="menu-item__name">Cantonese Roast Duck</span>
+                                <span class="menu-item__price">€24.90</span>
+                            </div>
+                            <div class="menu-item">
+                                <span class="menu-item__name">Char Siu</span>
+                                <span class="menu-item__price">€19.50</span>
+                            </div>
+                            <div class="menu-item">
+                                <span class="menu-item__name">Roast Pork Belly</span>
+                                <span class="menu-item__price">€21.80</span>
+                            </div>
+                            <div class="menu-item">
+                                <span class="menu-item__name">Soy Sauce Chicken</span>
+                                <span class="menu-item__price">€18.90</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-panel" role="tabpanel" id="noodles-panel" aria-labelledby="noodles-tab" hidden>
+                        <div class="menu-grid">
+                            <div class="menu-item">
+                                <span class="menu-item__name">Beef Ho Fun</span>
+                                <span class="menu-item__price">€16.50</span>
+                            </div>
+                            <div class="menu-item">
+                                <span class="menu-item__name">Yangzhou Fried Rice</span>
+                                <span class="menu-item__price">€14.80</span>
+                            </div>
+                            <div class="menu-item">
+                                <span class="menu-item__name">Dan Dan Noodles</span>
+                                <span class="menu-item__price">€15.90</span>
+                            </div>
+                            <div class="menu-item">
+                                <span class="menu-item__name">Wonton Noodle Soup</span>
+                                <span class="menu-item__price">€13.50</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="menu-cta">
+                    <a href="/assets/menu.pdf" class="btn btn--primary" target="_blank">Open Full Menu (PDF)</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="experience">
+            <div class="container">
+                <h2 class="section-title">Why New Oriental</h2>
+                
+                <div class="value-cards">
+                    <div class="value-card">
+                        <div class="value-card__icon">🥟</div>
+                        <h3 class="value-card__title">Authentic Cantonese Techniques</h3>
+                        <p class="value-card__description">Traditional methods passed down through generations, ensuring every dish maintains its authentic flavor profile.</p>
+                    </div>
+                    
+                    <div class="value-card">
+                        <div class="value-card__icon">🍽️</div>
+                        <h3 class="value-card__title">Made for Sharing</h3>
+                        <p class="value-card__description">Our dishes are crafted for communal dining, bringing families and friends together over exceptional food.</p>
+                    </div>
+                    
+                    <div class="value-card">
+                        <div class="value-card__icon">🏛️</div>
+                        <h3 class="value-card__title">Central Location & Warm Service</h3>
+                        <p class="value-card__description">Located in the heart of Eindhoven with welcoming service that makes every visit memorable.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hours & Location -->
+        <section class="hours-location" id="hours">
+            <div class="container">
+                <div class="hours-location__grid">
+                    <div class="hours-card">
+                        <h3 class="card-title">Opening Hours</h3>
+                        <table class="hours-table">
+                            <caption class="sr-only">Restaurant opening hours</caption>
+                            <tbody>
+                                <tr class="hours-row" data-day="monday">
+                                    <td class="day">Monday</td>
+                                    <td class="time">11:00 - 22:00</td>
+                                </tr>
+                                <tr class="hours-row" data-day="tuesday">
+                                    <td class="day">Tuesday</td>
+                                    <td class="time">11:00 - 22:00</td>
+                                </tr>
+                                <tr class="hours-row" data-day="wednesday">
+                                    <td class="day">Wednesday</td>
+                                    <td class="time">11:00 - 22:00</td>
+                                </tr>
+                                <tr class="hours-row" data-day="thursday">
+                                    <td class="day">Thursday</td>
+                                    <td class="time">11:00 - 22:00</td>
+                                </tr>
+                                <tr class="hours-row" data-day="friday">
+                                    <td class="day">Friday</td>
+                                    <td class="time">11:00 - 22:00</td>
+                                </tr>
+                                <tr class="hours-row" data-day="saturday">
+                                    <td class="day">Saturday</td>
+                                    <td class="time">11:00 - 22:00</td>
+                                </tr>
+                                <tr class="hours-row" data-day="sunday">
+                                    <td class="day">Sunday</td>
+                                    <td class="time">11:00 - 22:00</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <p class="hours-note">Kitchen open all day</p>
+                    </div>
+                    
+                    <div class="location-card" id="location">
+                        <h3 class="card-title">Find Us</h3>
+                        <div class="location-info">
+                            <address class="address">
+                                Heuvel Galerie<br>
+                                5611 DK Eindhoven<br>
+                                Netherlands
+                            </address>
+                            <p class="parking-note">Parking available in Heuvel Galerie</p>
+                        </div>
+                        
+                        <div class="location-actions">
+                            <a href="tel:+31401234567" class="btn btn--primary">Call Now</a>
+                            <a href="https://maps.google.com/?q=Heuvel+Galerie+Eindhoven" class="btn btn--secondary">Get Directions</a>
+                            <button class="btn btn--tertiary" id="copy-address">Copy Address</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews -->
+        <section class="reviews">
+            <div class="container">
+                <h2 class="section-title">What Our Guests Say</h2>
+                
+                <div class="review-carousel">
+                    <div class="review-track">
+                        <div class="review-card">
+                            <div class="review-stars">★★★★★</div>
+                            <blockquote class="review-text">"Absolutely authentic dim sum! The har gow were perfectly translucent and the char siu bao had the most incredible filling. Will definitely return."</blockquote>
+                            <cite class="review-author">— M.V., December 2024</cite>
+                        </div>
+                        
+                        <div class="review-card">
+                            <div class="review-stars">★★★★★</div>
+                            <blockquote class="review-text">"Best Cantonese restaurant in Eindhoven. The roast duck was crispy and flavorful, and the service was warm and welcoming."</blockquote>
+                            <cite class="review-author">— J.L., November 2024</cite>
+                        </div>
+                        
+                        <div class="review-card">
+                            <div class="review-stars">★★★★★</div>
+                            <blockquote class="review-text">"Perfect for family dining. Great variety of dishes and the staff helped us choose the best options for our group. Highly recommended!"</blockquote>
+                            <cite class="review-author">— S.K., November 2024</cite>
+                        </div>
+                    </div>
+                    
+                    <div class="review-controls">
+                        <button class="review-btn review-btn--prev" aria-label="Previous review">‹</button>
+                        <button class="review-btn review-btn--next" aria-label="Next review">›</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section class="gallery" id="gallery">
+            <div class="container">
+                <h2 class="section-title">Gallery</h2>
+                
+                <div class="gallery-grid">
+                    <img src="/assets/gallery-1.jpg" alt="Steaming bamboo baskets filled with fresh dim sum" class="gallery-item" data-gallery="1">
+                    <img src="/assets/gallery-2.jpg" alt="Traditional tea ceremony with jasmine tea" class="gallery-item gallery-item--wide" data-gallery="2">
+                    <img src="/assets/gallery-3.jpg" alt="Chef preparing fresh har gow dumplings" class="gallery-item" data-gallery="3">
+                    <img src="/assets/gallery-4.jpg" alt="Cantonese roast duck with crispy skin" class="gallery-item gallery-item--tall" data-gallery="4">
+                    <img src="/assets/gallery-5.jpg" alt="Elegant restaurant interior with traditional decor" class="gallery-item" data-gallery="5">
+                    <img src="/assets/gallery-6.jpg" alt="Wok cooking with flames and fresh ingredients" class="gallery-item" data-gallery="6">
+                    <img src="/assets/gallery-7.jpg" alt="Colorful array of dim sum varieties" class="gallery-item gallery-item--wide" data-gallery="7">
+                    <img src="/assets/gallery-8.jpg" alt="Family enjoying meal together" class="gallery-item" data-gallery="8">
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Banner -->
+        <section class="cta-banner">
+            <div class="container">
+                <div class="cta-banner__content">
+                    <h2 class="cta-banner__title">Ready for authentic dim sum?</h2>
+                    <p class="cta-banner__subtitle">Open daily 11:00 - 22:00</p>
+                    <a href="tel:+31401234567" class="btn btn--primary btn--large">Call to Book Now</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__about">
+                    <h3 class="footer__title">New Oriental Food City</h3>
+                    <p class="footer__description">Bringing authentic Cantonese cuisine to Eindhoven since our founding. We're committed to traditional techniques, quality ingredients, and warm hospitality that makes every visit special.</p>
+                </div>
+                
+                <div class="footer__links">
+                    <h4 class="footer__subtitle">Quick Links</h4>
+                    <ul class="footer__list">
+                        <li><a href="#menu" class="footer__link">Menu</a></li>
+                        <li><a href="#dim-sum" class="footer__link">Dim Sum</a></li>
+                        <li><a href="#gallery" class="footer__link">Gallery</a></li>
+                        <li><a href="/assets/menu.pdf" class="footer__link" target="_blank">Full Menu (PDF)</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__hours">
+                    <h4 class="footer__subtitle">Hours</h4>
+                    <p class="footer__text">Monday - Sunday<br>11:00 - 22:00</p>
+                    <p class="footer__text">Kitchen open all day</p>
+                </div>
+                
+                <div class="footer__contact">
+                    <h4 class="footer__subtitle">Contact</h4>
+                    <address class="footer__address">
+                        Heuvel Galerie<br>
+                        5611 DK Eindhoven<br>
+                        Netherlands
+                    </address>
+                    <p class="footer__text">
+                        <a href="tel:+31401234567" class="footer__link">+31 40 123 4567</a><br>
+                        <a href="mailto:info@neworientaleindhoven.nl" class="footer__link">info@neworientaleindhoven.nl</a>
+                    </p>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy; 2024 New Oriental Food City. All rights reserved.</p>
+                <p class="footer__allergens">Please inform staff of any allergies or dietary requirements.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
+        <div class="lightbox__content">
+            <button class="lightbox__close" aria-label="Close gallery">×</button>
+            <img src="/placeholder.svg" alt="" class="lightbox__image" id="lightbox-image">
+        </div>
+    </dialog>
+
+    <!-- Toast -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="app.js" defer></script>
+</body>
+</html>
